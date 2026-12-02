@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-02",
+  "open_updated_at": "2026-12-02 01:29",
+  "close_updated_at": "2026-12-02 13:53",
+  "stocks": [
+    {
+      "code": "032830",
+      "name": "삼성생명",
+      "morning_action": "관찰",
+      "first_price": 276500.0,
+      "close_price": 279500.0,
+      "close_return": 1.08,
+      "day_peak_return": 3.62,
+      "mae": 0.0
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "morning_action": "관찰",
+      "first_price": 49200.0,
+      "close_price": 48950.0,
+      "close_return": -0.51,
+      "day_peak_return": 2.03,
+      "mae": -1.63
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "morning_action": "관찰",
+      "first_price": 1286000.0,
+      "close_price": 1298000.0,
+      "close_return": 0.93,
+      "day_peak_return": 3.58,
+      "mae": -0.39
+    },
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "관찰",
+      "first_price": 286500.0,
+      "close_price": 292500.0,
+      "close_return": 2.09,
+      "day_peak_return": 4.71,
+      "mae": 0.0
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "morning_action": "눌림 대기",
+      "first_price": 222000.0,
+      "close_price": 220500.0,
+      "close_return": -0.68,
+      "day_peak_return": 1.35,
+      "mae": -1.58
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "morning_action": "관찰",
+      "first_price": 194800.0,
+      "close_price": 194400.0,
+      "close_return": -0.21,
+      "day_peak_return": 3.95,
+      "mae": -0.87
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "소액 검토",
+      "first_price": 692000.0,
+      "close_price": 694000.0,
+      "close_return": 0.29,
+      "day_peak_return": 1.88,
+      "mae": -1.59
+    }
+  ]
+}
