@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "open_updated_at": "2026-12-03 06:55",
+  "close_updated_at": "2026-12-03 18:20",
+  "stocks": [
+    {
+      "code": "032830",
+      "name": "삼성생명",
+      "morning_action": "눌림 대기",
+      "first_price": 277000.0,
+      "close_price": 278500.0,
+      "close_return": 0.54,
+      "day_peak_return": 2.89,
+      "mae": 0.0
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "morning_action": "눌림 대기",
+      "first_price": 1265000.0,
+      "close_price": 1337000.0,
+      "close_return": 5.69,
+      "day_peak_return": 7.83,
+      "mae": 1.11
+    },
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "눌림 대기",
+      "first_price": 287000.0,
+      "close_price": 300500.0,
+      "close_return": 4.7,
+      "day_peak_return": 7.32,
+      "mae": 1.39
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "눌림 대기",
+      "first_price": 692000.0,
+      "close_price": 747000.0,
+      "close_return": 7.95,
+      "day_peak_return": 9.39,
+      "mae": 1.3
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "morning_action": "눌림 대기",
+      "first_price": 47950.0,
+      "close_price": 55100.0,
+      "close_return": 14.91,
+      "day_peak_return": 16.79,
+      "mae": 1.15
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "morning_action": "관찰",
+      "first_price": 192000.0,
+      "close_price": 199900.0,
+      "close_return": 4.11,
+      "day_peak_return": 5.21,
+      "mae": 1.3
+    }
+  ]
+}
