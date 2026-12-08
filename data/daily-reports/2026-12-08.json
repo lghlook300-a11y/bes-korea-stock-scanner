@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "open_updated_at": "2026-12-08 05:57",
+  "close_updated_at": "2026-12-08 20:09",
+  "stocks": [
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "눌림 대기",
+      "first_price": 301000.0,
+      "close_price": 313500.0,
+      "close_return": 4.15,
+      "day_peak_return": 4.65,
+      "mae": -4.32
+    },
+    {
+      "code": "055550",
+      "name": "신한지주",
+      "morning_action": "눌림 대기",
+      "first_price": 89000.0,
+      "close_price": 91400.0,
+      "close_return": 2.7,
+      "day_peak_return": 4.72,
+      "mae": -0.22
+    },
+    {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "morning_action": "눌림 대기",
+      "first_price": 269000.0,
+      "close_price": 290500.0,
+      "close_return": 7.99,
+      "day_peak_return": 8.36,
+      "mae": -0.93
+    },
+    {
+      "code": "086790",
+      "name": "하나금융지주",
+      "morning_action": "눌림 대기",
+      "first_price": 123600.0,
+      "close_price": 126400.0,
+      "close_return": 2.27,
+      "day_peak_return": 4.37,
+      "mae": -0.16
+    }
+  ]
+}
