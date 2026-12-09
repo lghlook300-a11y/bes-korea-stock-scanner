@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "open_updated_at": "2026-12-09 04:41",
+  "close_updated_at": "2026-12-09 20:52",
+  "stocks": [
+    {
+      "code": "051910",
+      "name": "LG화학",
+      "morning_action": "눌림 대기",
+      "first_price": 246000.0,
+      "close_price": 256000.0,
+      "close_return": 4.07,
+      "day_peak_return": 6.91,
+      "mae": 0.2
+    },
+    {
+      "code": "086790",
+      "name": "하나금융지주",
+      "morning_action": "눌림 대기",
+      "first_price": 126400.0,
+      "close_price": 127100.0,
+      "close_return": 0.55,
+      "day_peak_return": 1.42,
+      "mae": -1.03
+    },
+    {
+      "code": "055550",
+      "name": "신한지주",
+      "morning_action": "눌림 대기",
+      "first_price": 91400.0,
+      "close_price": 92900.0,
+      "close_return": 1.64,
+      "day_peak_return": 2.3,
+      "mae": -0.98
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "morning_action": "관찰",
+      "first_price": 324500.0,
+      "close_price": 331500.0,
+      "close_return": 2.16,
+      "day_peak_return": 4.47,
+      "mae": -2.0
+    }
+  ]
+}
