@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "open_updated_at": "2026-12-10 07:42",
+  "close_updated_at": "2026-12-10 23:46",
+  "stocks": [
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "morning_action": "눌림 대기",
+      "first_price": 378000.0,
+      "close_price": 385500.0,
+      "close_return": 1.98,
+      "day_peak_return": 3.17,
+      "mae": -0.26
+    },
+    {
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "morning_action": "관찰",
+      "first_price": 1425000.0,
+      "close_price": 1451000.0,
+      "close_return": 1.82,
+      "day_peak_return": 3.72,
+      "mae": -2.39
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "눌림 대기",
+      "first_price": 273500.0,
+      "close_price": 276500.0,
+      "close_return": 1.1,
+      "day_peak_return": 3.29,
+      "mae": 0.37
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "morning_action": "눌림 대기",
+      "first_price": 331500.0,
+      "close_price": 338000.0,
+      "close_return": 1.96,
+      "day_peak_return": 4.07,
+      "mae": 0.75
+    },
+    {
+      "code": "032830",
+      "name": "삼성생명",
+      "morning_action": "눌림 대기",
+      "first_price": 278500.0,
+      "close_price": 280500.0,
+      "close_return": 0.72,
+      "day_peak_return": 3.59,
+      "mae": -0.9
+    },
+    {
+      "code": "042660",
+      "name": "한화오션",
+      "morning_action": "눌림 대기",
+      "first_price": 51700.0,
+      "close_price": 52200.0,
+      "close_return": 0.97,
+      "day_peak_return": 2.9,
+      "mae": -1.16
+    }
+  ]
+}
