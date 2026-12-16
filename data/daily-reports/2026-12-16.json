@@ -1,15 +1,15 @@
 {
   "date": "2026-12-16",
   "open_updated_at": "2026-12-16 04:46",
-  "close_updated_at": "2026-12-16 12:05",
+  "close_updated_at": "2026-12-16 20:53",
   "stocks": [
     {
       "code": "012330",
       "name": "현대모비스",
       "morning_action": "눌림 대기",
       "first_price": 392500.0,
-      "close_price": 386000.0,
-      "close_return": -1.66,
+      "close_price": 380000.0,
+      "close_return": -3.18,
       "day_peak_return": 0.38,
       "mae": -5.48
     },
@@ -18,8 +18,8 @@
       "name": "LG에너지솔루션",
       "morning_action": "눌림 대기",
       "first_price": 346500.0,
-      "close_price": 358500.0,
-      "close_return": 3.46,
+      "close_price": 357500.0,
+      "close_return": 3.17,
       "day_peak_return": 4.62,
       "mae": -2.02
     },
@@ -28,8 +28,8 @@
       "name": "삼성SDI",
       "morning_action": "눌림 대기",
       "first_price": 475500.0,
-      "close_price": 483500.0,
-      "close_return": 1.68,
+      "close_price": 485500.0,
+      "close_return": 2.1,
       "day_peak_return": 2.63,
       "mae": -3.68
     },
@@ -38,8 +38,8 @@
       "name": "LG화학",
       "morning_action": "눌림 대기",
       "first_price": 255500.0,
-      "close_price": 268500.0,
-      "close_return": 5.09,
+      "close_price": 267000.0,
+      "close_return": 4.5,
       "day_peak_return": 5.87,
       "mae": -4.31
     },
@@ -51,16 +51,16 @@
       "close_price": 27550.0,
       "close_return": -1.25,
       "day_peak_return": 1.08,
-      "mae": -1.97
+      "mae": -2.87
     },
     {
       "code": "042660",
       "name": "한화오션",
       "morning_action": "관찰",
       "first_price": 51000.0,
-      "close_price": 51400.0,
-      "close_return": 0.78,
-      "day_peak_return": 1.18,
+      "close_price": 52600.0,
+      "close_return": 3.14,
+      "day_peak_return": 4.51,
       "mae": -4.22
     },
     {
@@ -68,9 +68,9 @@
       "name": "두산에너빌리티",
       "morning_action": "관찰",
       "first_price": 47600.0,
-      "close_price": 47900.0,
-      "close_return": 0.63,
-      "day_peak_return": 0.63,
+      "close_price": 48650.0,
+      "close_return": 2.21,
+      "day_peak_return": 2.52,
       "mae": -3.68
     }
   ]
