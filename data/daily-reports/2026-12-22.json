@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "open_updated_at": "2026-12-22 02:06",
+  "close_updated_at": "2026-12-22 15:57",
+  "stocks": [
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "눌림 대기",
+      "first_price": 320000.0,
+      "close_price": 316000.0,
+      "close_return": -1.25,
+      "day_peak_return": 2.34,
+      "mae": -3.44
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "morning_action": "눌림 대기",
+      "first_price": 448500.0,
+      "close_price": 450500.0,
+      "close_return": 0.45,
+      "day_peak_return": 1.45,
+      "mae": -1.23
+    },
+    {
+      "code": "000270",
+      "name": "기아",
+      "morning_action": "눌림 대기",
+      "first_price": 104100.0,
+      "close_price": 107000.0,
+      "close_return": 2.79,
+      "day_peak_return": 4.13,
+      "mae": -0.86
+    },
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "눌림 대기",
+      "first_price": 316500.0,
+      "close_price": 313500.0,
+      "close_return": -0.95,
+      "day_peak_return": 0.95,
+      "mae": -1.9
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "관찰",
+      "first_price": 700000.0,
+      "close_price": 726000.0,
+      "close_return": 3.71,
+      "day_peak_return": 6.57,
+      "mae": 0.0
+    },
+    {
+      "code": "009540",
+      "name": "HD한국조선해양",
+      "morning_action": "눌림 대기",
+      "first_price": 263500.0,
+      "close_price": 266500.0,
+      "close_return": 1.14,
+      "day_peak_return": 4.36,
+      "mae": -0.76
+    }
+  ]
+}
