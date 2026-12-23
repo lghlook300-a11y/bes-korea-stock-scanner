@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-23",
+  "open_updated_at": "2026-12-23 00:14",
+  "close_updated_at": "2026-12-23 15:25",
+  "stocks": [
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "관찰",
+      "first_price": 726000.0,
+      "close_price": 741000.0,
+      "close_return": 2.07,
+      "day_peak_return": 5.37,
+      "mae": 0.28
+    },
+    {
+      "code": "000270",
+      "name": "기아",
+      "morning_action": "눌림 대기",
+      "first_price": 105700.0,
+      "close_price": 109900.0,
+      "close_return": 3.97,
+      "day_peak_return": 5.11,
+      "mae": 1.61
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "morning_action": "눌림 대기",
+      "first_price": 443500.0,
+      "close_price": 444500.0,
+      "close_return": 0.23,
+      "day_peak_return": 3.16,
+      "mae": -0.9
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "눌림 대기",
+      "first_price": 312000.0,
+      "close_price": 315500.0,
+      "close_return": 1.12,
+      "day_peak_return": 4.81,
+      "mae": -1.6
+    },
+    {
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "morning_action": "소액 검토",
+      "first_price": 1410000.0,
+      "close_price": 1436000.0,
+      "close_return": 1.84,
+      "day_peak_return": 2.77,
+      "mae": -0.07
+    },
+    {
+      "code": "009540",
+      "name": "HD한국조선해양",
+      "morning_action": "눌림 대기",
+      "first_price": 267000.0,
+      "close_price": 273000.0,
+      "close_return": 2.25,
+      "day_peak_return": 3.75,
+      "mae": 0.0
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "morning_action": "소액 검토",
+      "first_price": 52100.0,
+      "close_price": 55900.0,
+      "close_return": 7.29,
+      "day_peak_return": 10.75,
+      "mae": -0.96
+    },
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "관찰",
+      "first_price": 311000.0,
+      "close_price": 318000.0,
+      "close_return": 2.25,
+      "day_peak_return": 5.79,
+      "mae": 1.45
+    },
+    {
+      "code": "032830",
+      "name": "삼성생명",
+      "morning_action": "관찰",
+      "first_price": 277000.0,
+      "close_price": 278000.0,
+      "close_return": 0.36,
+      "day_peak_return": 5.05,
+      "mae": -0.54
+    }
+  ]
+}
