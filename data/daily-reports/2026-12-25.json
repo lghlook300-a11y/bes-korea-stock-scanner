@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "open_updated_at": "2026-12-25 00:01",
+  "close_updated_at": "2026-12-25 15:49",
+  "stocks": [
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "눌림 대기",
+      "first_price": 326000.0,
+      "close_price": 326000.0,
+      "close_return": 0.0,
+      "day_peak_return": 3.68,
+      "mae": -3.22
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "morning_action": "눌림 대기",
+      "first_price": 461000.0,
+      "close_price": 461000.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.19,
+      "mae": -3.58
+    },
+    {
+      "code": "000270",
+      "name": "기아",
+      "morning_action": "눌림 대기",
+      "first_price": 111900.0,
+      "close_price": 111900.0,
+      "close_return": 0.0,
+      "day_peak_return": 2.41,
+      "mae": -2.06
+    },
+    {
+      "code": "028260",
+      "name": "삼성물산",
+      "morning_action": "눌림 대기",
+      "first_price": 321000.0,
+      "close_price": 321000.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.09,
+      "mae": -0.93
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "관찰",
+      "first_price": 735000.0,
+      "close_price": 735000.0,
+      "close_return": 0.0,
+      "day_peak_return": 3.67,
+      "mae": -0.68
+    },
+    {
+      "code": "032830",
+      "name": "삼성생명",
+      "morning_action": "관찰",
+      "first_price": 278500.0,
+      "close_price": 278500.0,
+      "close_return": 0.0,
+      "day_peak_return": 2.51,
+      "mae": -1.08
+    },
+    {
+      "code": "015760",
+      "name": "한국전력",
+      "morning_action": "관찰",
+      "first_price": 27350.0,
+      "close_price": 27350.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.83,
+      "mae": -0.55
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "morning_action": "관찰",
+      "first_price": 55000.0,
+      "close_price": 55000.0,
+      "close_return": 0.0,
+      "day_peak_return": 3.27,
+      "mae": -1.27
+    },
+    {
+      "code": "009540",
+      "name": "HD한국조선해양",
+      "morning_action": "관찰",
+      "first_price": 271500.0,
+      "close_price": 271500.0,
+      "close_return": 0.0,
+      "day_peak_return": 2.58,
+      "mae": 0.0
+    },
+    {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "morning_action": "관찰",
+      "first_price": 279000.0,
+      "close_price": 279000.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.25,
+      "mae": -0.54
+    }
+  ]
+}
