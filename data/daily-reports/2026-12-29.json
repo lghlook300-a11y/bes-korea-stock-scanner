@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "open_updated_at": "2026-12-29 03:04",
+  "close_updated_at": "2026-12-29 16:35",
+  "stocks": [
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "morning_action": "관찰",
+      "first_price": 219500.0,
+      "close_price": 223500.0,
+      "close_return": 1.82,
+      "day_peak_return": 2.28,
+      "mae": -0.23
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "morning_action": "눌림 대기",
+      "first_price": 750000.0,
+      "close_price": 779000.0,
+      "close_return": 3.87,
+      "day_peak_return": 5.2,
+      "mae": -3.07
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "관찰",
+      "first_price": 307500.0,
+      "close_price": 317500.0,
+      "close_return": 3.25,
+      "day_peak_return": 5.2,
+      "mae": 2.28
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "morning_action": "관찰",
+      "first_price": 444000.0,
+      "close_price": 461000.0,
+      "close_return": 3.83,
+      "day_peak_return": 4.73,
+      "mae": 0.9
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "morning_action": "관찰",
+      "first_price": 340000.0,
+      "close_price": 352500.0,
+      "close_return": 3.68,
+      "day_peak_return": 4.26,
+      "mae": 0.0
+    }
+  ]
+}
