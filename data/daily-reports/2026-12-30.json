@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "open_updated_at": "2026-12-30 00:55",
+  "close_updated_at": "2026-12-30 16:03",
+  "stocks": [
+    {
+      "code": "196170",
+      "name": "알테오젠",
+      "morning_action": "관찰",
+      "first_price": 189100.0,
+      "close_price": 189900.0,
+      "close_return": 0.42,
+      "day_peak_return": 1.75,
+      "mae": -1.32
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "morning_action": "관찰",
+      "first_price": 467000.0,
+      "close_price": 472000.0,
+      "close_return": 1.07,
+      "day_peak_return": 1.82,
+      "mae": -1.18
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "morning_action": "관찰",
+      "first_price": 224000.0,
+      "close_price": 231000.0,
+      "close_return": 3.12,
+      "day_peak_return": 4.46,
+      "mae": 0.0
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "morning_action": "눌림 대기",
+      "first_price": 352500.0,
+      "close_price": 365500.0,
+      "close_return": 3.69,
+      "day_peak_return": 5.53,
+      "mae": -0.28
+    },
+    {
+      "code": "086520",
+      "name": "에코프로",
+      "morning_action": "관찰",
+      "first_price": 73000.0,
+      "close_price": 78600.0,
+      "close_return": 7.67,
+      "day_peak_return": 8.63,
+      "mae": -0.41
+    },
+    {
+      "code": "247540",
+      "name": "에코프로비엠",
+      "morning_action": "눌림 대기",
+      "first_price": 104800.0,
+      "close_price": 114200.0,
+      "close_return": 8.97,
+      "day_peak_return": 10.02,
+      "mae": -1.15
+    },
+    {
+      "code": "051910",
+      "name": "LG화학",
+      "morning_action": "눌림 대기",
+      "first_price": 279000.0,
+      "close_price": 288000.0,
+      "close_return": 3.23,
+      "day_peak_return": 6.45,
+      "mae": -0.9
+    }
+  ]
+}
