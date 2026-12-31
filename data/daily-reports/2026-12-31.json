@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "open_updated_at": "2026-12-31 00:29",
+  "close_updated_at": "2026-12-31 16:06",
+  "stocks": [
+    {
+      "code": "086520",
+      "name": "에코프로",
+      "morning_action": "관찰",
+      "first_price": 78700.0,
+      "close_price": 78700.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.76,
+      "mae": -7.62
+    },
+    {
+      "code": "247540",
+      "name": "에코프로비엠",
+      "morning_action": "눌림 대기",
+      "first_price": 114200.0,
+      "close_price": 114200.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.96,
+      "mae": -9.28
+    },
+    {
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "morning_action": "눌림 대기",
+      "first_price": 1588000.0,
+      "close_price": 1588000.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.51,
+      "mae": -6.8
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "morning_action": "눌림 대기",
+      "first_price": 232000.0,
+      "close_price": 232000.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.86,
+      "mae": -3.45
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "morning_action": "눌림 대기",
+      "first_price": 365000.0,
+      "close_price": 365000.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.92,
+      "mae": -3.7
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "morning_action": "눌림 대기",
+      "first_price": 318500.0,
+      "close_price": 318500.0,
+      "close_return": 0.0,
+      "day_peak_return": 1.1,
+      "mae": -1.73
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "morning_action": "관찰",
+      "first_price": 472000.0,
+      "close_price": 472000.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.74,
+      "mae": -2.22
+    },
+    {
+      "code": "051910",
+      "name": "LG화학",
+      "morning_action": "눌림 대기",
+      "first_price": 287500.0,
+      "close_price": 287500.0,
+      "close_return": 0.0,
+      "day_peak_return": 3.3,
+      "mae": -3.83
+    },
+    {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "morning_action": "눌림 대기",
+      "first_price": 291500.0,
+      "close_price": 291500.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.86,
+      "mae": -3.77
+    },
+    {
+      "code": "196170",
+      "name": "알테오젠",
+      "morning_action": "눌림 대기",
+      "first_price": 191200.0,
+      "close_price": 191200.0,
+      "close_return": 0.0,
+      "day_peak_return": 0.63,
+      "mae": -2.41
+    }
+  ]
+}
